@@ -1,0 +1,152 @@
+
+--- PAGE 1 ---
+Patient Name : MR. DESH RAJ SHARMA
+Age / Gender : 63 years / Male
+Patient ID : 20221
+Source : DIRECT
+Referral : SELF
+Collection Time : Aug 17, 2025, 09:44 a.m.
+Reporting Time : Aug 17, 2025, 02:20 p.m.
+252290013
+Sample ID : 
+Test Description
+Value(s)
+Reference Range
+Unit(s)
+Scan for PDF
+COMPLETE BLOOD COUNT
+HEMOGLOBIN
+Method : Automated cell counter - Non cyanometh
+hemoglobin analysis
+12.5
+13 - 17
+g/dl
+PCV
+Method : Automatic Cell Counter - RBC pulse height
+detection method
+39.9
+40 - 50
+%
+RBC COUNT
+Method : Automated cell counter - Impedence variation DC
+capacitance
+4.42
+4.5 - 5.5
+million/cu.mm
+MCV
+Method : Calculated
+90.3
+83-101
+fL
+MCH
+Method : Calculated
+28.2
+27 - 32
+pg
+MCHC
+Method : Calculated
+31.2
+31.5 - 34.5
+%
+TLC
+Method : Automated cell counter - Impedence variation DC
+capacitance
+6350
+4000 - 11000
+cells/cu.mm
+DIFFERENTIAL LEUKOCYTE COUNT
+NEUTROPHILS
+57
+40 - 75
+%
+LYMPHOCYTES
+31
+20 - 40
+%
+EOSINOPHIL
+06
+2 - 6
+%
+MONOCYTES
+06
+4 - 8
+%
+BASOPHILS
+00
+0 - 2
+%
+INTERPRETATION & NOTES
+Differential leucocyte count - Method - Manual Microscopy
+Page 1 of 3
+
+--- PAGE 2 ---
+Patient Name : MR. DESH RAJ SHARMA
+Age / Gender : 63 years / Male
+Patient ID : 20221
+Source : DIRECT
+Referral : SELF
+Collection Time : Aug 17, 2025, 09:44 a.m.
+Reporting Time : Aug 17, 2025, 02:20 p.m.
+252290013
+Sample ID : 
+Test Description
+Value(s)
+Reference Range
+Unit(s)
+Scan for PDF
+PLATELET COUNT
+Method : Automated cell counter - Impedence variation DC
+capacitance
+230
+150 - 450
+10^3/µl
+RDW-SD*
+Method : Automated Blood cell Counter
+46.9
+37 - 54
+fL
+INTERPRETATION & NOTES
+Type of primary sample for complete blood count - K2 EDTA Whole blood
+**END OF REPORT**
+Page 2 of 3
+
+--- PAGE 3 ---
+Patient Name : MR. DESH RAJ SHARMA
+Age / Gender : 63 years / Male
+Patient ID : 20221
+Source : DIRECT
+Referral : SELF
+Collection Time : Aug 17, 2025, 09:44 a.m.
+Reporting Time : Aug 17, 2025, 02:20 p.m.
+252290013
+Sample ID : 
+Test Description
+Value(s)
+Reference Range
+Unit(s)
+Scan for PDF
+Widal Slide
+WIDAL SLIDE
+Rapid slide test direct agglutination (Semi quantitative)
+Salmonella typhi O (TO)
+1:160
+Salmonella typhi H (TH)
+1:80
+Salmonella paratyphi A, H (AH)
+1:80
+Salmonella paratyphi B, H (BH)
+1:80
+ 
+Note:
+1. Titres 1:80 and above of “O” antigen & 1:160 and above of “H” antigen are significant
+2. Rising titres are significant
+3. The recommended Widal test is by Tube Agglutination Method
+Comments
+This test measures somatic O and flagellar H antibodies against Typhoid and Paratyphoid bacilli. Theagglutinins usually
+appear at the end of the first week of infection and increase steadily till third / fourth week after which the decline starts.
+A positive Widal test may occur because of typhoid vaccination or previous typhoid infection and in certain autoimmune
+diseases. Non specific febrile disease may cause this titre to increase (anamnestic reaction). The test may be falsely
+negative in cases of Enteric fever treated with antibiotics in the early stages. The recommended test specially in the first
+week after infection is Blood Culture.
+**END OF REPORT**
+Page 3 of 3
