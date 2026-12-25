@@ -1,0 +1,131 @@
+{
+    "report_type": "Multi-panel Medical Report",
+    "report_categories": [
+        "CBC",
+        "Kidney Function",
+        "Thyroid",
+        "Liver Function"
+    ],
+    "report_date": null,
+    "patient_information": {
+        "age": null
+    },
+    "parameters": [
+        {
+            "parameter_name": "hemoglobin",
+            "category": "CBC",
+            "original_value": "13.5",
+            "normalized_value": 13.5,
+            "unit": "g/dL",
+            "reference_range": null,
+            "abnormality_indicator": null,
+            "source_page": 1,
+            "extraction_confidence": 96.5,
+            "manual_review_required": false
+        },
+        {
+            "parameter_name": "wbc",
+            "category": "CBC",
+            "original_value": "7500",
+            "normalized_value": 7500,
+            "unit": null,
+            "reference_range": null,
+            "abnormality_indicator": null,
+            "source_page": 1,
+            "extraction_confidence": 96.5,
+            "manual_review_required": false
+        },
+        {
+            "parameter_name": "rbc",
+            "category": "CBC",
+            "original_value": "4.8",
+            "normalized_value": 4.8,
+            "unit": null,
+            "reference_range": null,
+            "abnormality_indicator": null,
+            "source_page": 1,
+            "extraction_confidence": 96.5,
+            "manual_review_required": false
+        },
+        {
+            "parameter_name": "platelets",
+            "category": "CBC",
+            "original_value": "250000",
+            "normalized_value": 250000,
+            "unit": null,
+            "reference_range": null,
+            "abnormality_indicator": null,
+            "source_page": 1,
+            "extraction_confidence": 96.5,
+            "manual_review_required": false
+        },
+        {
+            "parameter_name": "creatinine",
+            "category": "Kidney Function",
+            "original_value": "1.0",
+            "normalized_value": 1,
+            "unit": "mg/dL",
+            "reference_range": null,
+            "abnormality_indicator": null,
+            "source_page": 1,
+            "extraction_confidence": 96.5,
+            "manual_review_required": false
+        },
+        {
+            "parameter_name": "urea",
+            "category": "Kidney Function",
+            "original_value": "30",
+            "normalized_value": 30,
+            "unit": "mg/dL",
+            "reference_range": null,
+            "abnormality_indicator": null,
+            "source_page": 1,
+            "extraction_confidence": 96.5,
+            "manual_review_required": false
+        },
+        {
+            "parameter_name": "tsh",
+            "category": "Thyroid",
+            "original_value": "2.5",
+            "normalized_value": 2.5,
+            "unit": null,
+            "reference_range": null,
+            "abnormality_indicator": null,
+            "source_page": 1,
+            "extraction_confidence": 96.5,
+            "manual_review_required": false
+        },
+        {
+            "parameter_name": "alt",
+            "category": "Liver Function",
+            "original_value": "25",
+            "normalized_value": 25,
+            "unit": "U/L",
+            "reference_range": null,
+            "abnormality_indicator": null,
+            "source_page": 1,
+            "extraction_confidence": 96.5,
+            "manual_review_required": false
+        },
+        {
+            "parameter_name": "ast",
+            "category": "Liver Function",
+            "original_value": "22",
+            "normalized_value": 22,
+            "unit": "U/L",
+            "reference_range": null,
+            "abnormality_indicator": null,
+            "source_page": 1,
+            "extraction_confidence": 96.5,
+            "manual_review_required": false
+        }
+    ],
+    "summary": null,
+    "metadata": {
+        "source_file": "synthetic_medical_report.pdf",
+        "total_pages": 1,
+        "ocr_status": "completed",
+        "extraction_engine": "CV-HEART Medical Extractor",
+        "extraction_time": "2026-12-24T17:54:04"
+    }
+}

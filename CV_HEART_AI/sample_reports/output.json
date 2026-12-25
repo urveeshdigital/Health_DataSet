@@ -1,0 +1,92 @@
+{
+    "ocr_output": {
+        "file_name": "sample.pdf",
+        "file_type": ".pdf",
+        "total_pages": 1,
+        "pages": [
+            {
+                "page_number": 1,
+                "text": "MEDICAL REPORT\nPatient Age: 45\nBlood Pressure: 120/80\nCholesterol: 180 mg/dL\nHeart Rate: 75 bpm",
+                "confidence": null,
+                "word_confidence": [],
+                "method": "digital_text",
+                "processing_time_seconds": 0.022,
+                "needs_review": false
+            }
+        ],
+        "processing_time_seconds": 0.056,
+        "status": "completed"
+    },
+    "medical_data": {
+        "report_type": "Multi-panel Medical Report",
+        "report_categories": [
+            "Blood Pressure",
+            "Cardiac",
+            "Lipid Profile"
+        ],
+        "report_date": null,
+        "patient_information": {
+            "name": null,
+            "age": 45,
+            "gender": null
+        },
+        "parameters": [
+            {
+                "parameter_name": "systolic_bp",
+                "category": "Blood Pressure",
+                "original_value": "120",
+                "normalized_value": 120,
+                "unit": null,
+                "reference_range": null,
+                "abnormality_indicator": "UNKNOWN",
+                "source_page": 1,
+                "extraction_confidence": null,
+                "manual_review_required": false
+            },
+            {
+                "parameter_name": "diastolic_bp",
+                "category": "Blood Pressure",
+                "original_value": "80",
+                "normalized_value": 80,
+                "unit": null,
+                "reference_range": null,
+                "abnormality_indicator": "UNKNOWN",
+                "source_page": 1,
+                "extraction_confidence": null,
+                "manual_review_required": false
+            },
+            {
+                "parameter_name": "heart_rate",
+                "category": "Cardiac",
+                "original_value": "75",
+                "normalized_value": 75,
+                "unit": "bpm",
+                "reference_range": null,
+                "abnormality_indicator": "UNKNOWN",
+                "source_page": 1,
+                "extraction_confidence": null,
+                "manual_review_required": false
+            },
+            {
+                "parameter_name": "total_cholesterol",
+                "category": "Lipid Profile",
+                "original_value": "180",
+                "normalized_value": 180,
+                "unit": "mg/dl",
+                "reference_range": null,
+                "abnormality_indicator": "UNKNOWN",
+                "source_page": 1,
+                "extraction_confidence": null,
+                "manual_review_required": false
+            }
+        ],
+        "summary": null,
+        "metadata": {
+            "source_file": "sample.pdf",
+            "total_pages": 1,
+            "ocr_status": "completed",
+            "extraction_engine": "CV-HEART Medical Extractor",
+            "extraction_time": "2026-12-25T14:49:18"
+        }
+    }
+}

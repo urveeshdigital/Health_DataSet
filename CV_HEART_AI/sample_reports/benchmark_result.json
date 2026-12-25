@@ -1,0 +1,11 @@
+{
+    "file": "deskew_test.png",
+    "status": "completed",
+    "ocr_confidence": 89.58,
+    "cer_percent": 0.46,
+    "wer_percent": 2.06,
+    "processing_time_seconds": 10.022,
+    "needs_review": false,
+    "reference_word_count": 97,
+    "extracted_word_count": 96
+}
